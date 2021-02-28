@@ -127,7 +127,7 @@ _class_ vrcpy.Client(_*, loop=None, verify=True_)
                 b64 login  
                     b64
 
-            Optional for each:
+            Optional for each:  
                 mfa
 
          - username (_str_)  
