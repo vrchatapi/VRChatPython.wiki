@@ -1,7 +1,7 @@
 - [Home](https://github.com/vrchatapi/VRChatPython/wiki)
 - [WS Events](https://github.com/vrchatapi/VRChatPython/wiki/Websocket-Events)
 - Object Reference
-  - [Client](https://github.com/vrchatapi/VRChatPython/wiki/Client)
-  - [User](https://github.com/vrchatapi/VRChatPython/wiki/User)
-  - [Avatar](https://github.com/vrchatapi/VRChatPython/wiki/Avatar)
-  - [World](https://github.com/vrchatapi/VRChatPython/wiki/World)
+  - [Client](https://github.com/vrchatapi/VRChatPython/wiki/Client-Reference)
+  - [User](https://github.com/vrchatapi/VRChatPython/wiki/User-Reference)
+  - [Avatar](https://github.com/vrchatapi/VRChatPython/wiki/Avatar-Reference)
+  - [World](https://github.com/vrchatapi/VRChatPython/wiki/World-Reference)
