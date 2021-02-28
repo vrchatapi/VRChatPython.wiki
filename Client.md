@@ -1,5 +1,3 @@
-# Client Reference
-
 _class_ vrcpy.Client(_*, loop=None, verify=True_)  
     Class used as main VRChat Client  
 
