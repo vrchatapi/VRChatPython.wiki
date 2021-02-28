@@ -62,7 +62,7 @@ _class_ vrcpy.Client(_*, loop=None, verify=True_)
             **Return** a World object  
 
       
-        _coroutine_ **fetch\_permissions(_condensed=False_)  
+        _coroutine_ **fetch\_permissions**(_condensed=False_)  
           Fetch CurrentUser's permissions
 
             **Parameters:**  
@@ -84,7 +84,7 @@ _class_ vrcpy.Client(_*, loop=None, verify=True_)
             **Return** list of File objects
 
       
-        _coroutine_ **upgrade\_friends()  
+        _coroutine_ **upgrade\_friends**()  
             Updates entire friend cache into User objects  
             ***May use a lot of requests!***
 
