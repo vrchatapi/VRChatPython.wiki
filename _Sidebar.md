@@ -1,5 +1,5 @@
 - [Home](https://github.com/vrchatapi/VRChatPython/wiki)
-- [WS Events](https://github.com/vrchatapi/VRChatPython/wiki/Websocket-Events)
+- [Getting Started](https://github.com/vrchatapi/VRChatPython/wiki/Getting-Started)
 - Object Reference
   - [Client](https://github.com/vrchatapi/VRChatPython/wiki/Client-Reference)
   - [User](https://github.com/vrchatapi/VRChatPython/wiki/User-Reference)
