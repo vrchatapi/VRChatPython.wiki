@@ -151,8 +151,8 @@ _class_ vrcpy.Client(_*, loop=None, verify=True_)
     _coroutine_ **verify2fa**(_mfa_)  
       Complete Two Factor Auth after calling Client.login
 
-        **Parameters:**
-         - mfa (_str_)
+        **Parameters:**  
+         - mfa (_str_)  
             TOTP or OTP code to complete Two Factor Auth
 
 
