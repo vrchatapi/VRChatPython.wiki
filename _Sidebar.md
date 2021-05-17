@@ -1,7 +1,0 @@
-- [Home](https://github.com/vrchatapi/VRChatPython/wiki)
-- [Getting Started](https://github.com/vrchatapi/VRChatPython/wiki/Getting-Started)
-- Object Reference
-  - [Client](https://github.com/vrchatapi/VRChatPython/wiki/Client-Reference)
-  - [User](https://github.com/vrchatapi/VRChatPython/wiki/User-Reference)
-  - [Avatar](https://github.com/vrchatapi/VRChatPython/wiki/Avatar-Reference)
-  - [World](https://github.com/vrchatapi/VRChatPython/wiki/World-Reference)
